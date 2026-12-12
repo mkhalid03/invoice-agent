@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local IDE and OS files
+.idea/
+.DS_Store
+
+# Credentials and generated files
+.env
+.env.*
+!.env.example
+secrets/
+output/
+logs/
+.invoice-agent.lock
+
+# Optional local fonts
+assets/fonts/*.ttf
